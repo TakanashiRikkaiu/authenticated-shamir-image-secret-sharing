@@ -1,0 +1,134 @@
+{
+  "image": "data\\synthetic_photo_like.png",
+  "color": false,
+  "size": [
+    256,
+    256
+  ],
+  "t": 3,
+  "n": 5,
+  "p": 257,
+  "share_generation_time_sec": 0.012311000000408967,
+  "recovery_time_sec": 0.002913799999987532,
+  "success_recovery": {
+    "selected_indices": [
+      1,
+      2,
+      3
+    ],
+    "mse": 0.0,
+    "psnr": "Infinity",
+    "exact_match": true
+  },
+  "below_threshold_failure": {
+    "selected_indices": [
+      1,
+      2
+    ],
+    "mse": 6885.009704589844,
+    "psnr": 9.75175804125825,
+    "exact_match": false
+  },
+  "combination_test": [
+    {
+      "combo": [
+        1,
+        2,
+        3
+      ],
+      "mse": 0.0,
+      "psnr": "Infinity",
+      "exact_match": true
+    },
+    {
+      "combo": [
+        1,
+        2,
+        4
+      ],
+      "mse": 0.0,
+      "psnr": "Infinity",
+      "exact_match": true
+    },
+    {
+      "combo": [
+        1,
+        2,
+        5
+      ],
+      "mse": 0.0,
+      "psnr": "Infinity",
+      "exact_match": true
+    },
+    {
+      "combo": [
+        1,
+        3,
+        4
+      ],
+      "mse": 0.0,
+      "psnr": "Infinity",
+      "exact_match": true
+    },
+    {
+      "combo": [
+        1,
+        3,
+        5
+      ],
+      "mse": 0.0,
+      "psnr": "Infinity",
+      "exact_match": true
+    },
+    {
+      "combo": [
+        1,
+        4,
+        5
+      ],
+      "mse": 0.0,
+      "psnr": "Infinity",
+      "exact_match": true
+    },
+    {
+      "combo": [
+        2,
+        3,
+        4
+      ],
+      "mse": 0.0,
+      "psnr": "Infinity",
+      "exact_match": true
+    },
+    {
+      "combo": [
+        2,
+        3,
+        5
+      ],
+      "mse": 0.0,
+      "psnr": "Infinity",
+      "exact_match": true
+    },
+    {
+      "combo": [
+        2,
+        4,
+        5
+      ],
+      "mse": 0.0,
+      "psnr": "Infinity",
+      "exact_match": true
+    },
+    {
+      "combo": [
+        3,
+        4,
+        5
+      ],
+      "mse": 0.0,
+      "psnr": "Infinity",
+      "exact_match": true
+    }
+  ]
+}

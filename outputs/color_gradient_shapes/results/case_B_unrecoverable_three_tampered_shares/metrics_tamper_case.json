@@ -1,0 +1,30 @@
+{
+  "case_name": "case_B_unrecoverable_three_tampered_shares",
+  "tamper_share_ids": [
+    1,
+    2,
+    3
+  ],
+  "tampered_block_count_per_share": 25,
+  "block_size": 16,
+  "detection": {
+    "tp": 75,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1205,
+    "precision": 1.0,
+    "recall": 1.0,
+    "accuracy": 1.0
+  },
+  "authenticated_recovery": {
+    "mse": 2355.5433451334634,
+    "psnr": 14.409892606234898,
+    "exact_match": false,
+    "recoverable_pixel_rate": 0.90234375
+  },
+  "baseline_recovery": {
+    "mse": 864.2730102539062,
+    "psnr": 18.764294099189925,
+    "exact_match": false
+  }
+}

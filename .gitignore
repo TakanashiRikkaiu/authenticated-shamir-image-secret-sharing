@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+
+# Tooling and editor state
+.agents/
+.codex/
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+
+# Word temporary lock files
+~$*.docx
+
+# Temporary local files
+*.tmp
+*.log

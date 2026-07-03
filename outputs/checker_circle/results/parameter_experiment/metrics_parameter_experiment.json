@@ -1,0 +1,46 @@
+[
+  {
+    "t": 2,
+    "n": 3,
+    "parameter": "(2,3)",
+    "tolerable_lost_or_tampered_shares": 1,
+    "share_generation_time_sec": 0.006088900000577269,
+    "recovery_time_sec": 0.0014559999999619322,
+    "mse": 0.0,
+    "psnr": "Infinity",
+    "exact_match": true
+  },
+  {
+    "t": 3,
+    "n": 5,
+    "parameter": "(3,5)",
+    "tolerable_lost_or_tampered_shares": 2,
+    "share_generation_time_sec": 0.01338209999994433,
+    "recovery_time_sec": 0.0018487000006643939,
+    "mse": 0.0,
+    "psnr": "Infinity",
+    "exact_match": true
+  },
+  {
+    "t": 4,
+    "n": 6,
+    "parameter": "(4,6)",
+    "tolerable_lost_or_tampered_shares": 2,
+    "share_generation_time_sec": 0.018754599999738275,
+    "recovery_time_sec": 0.002252799999951094,
+    "mse": 0.0,
+    "psnr": "Infinity",
+    "exact_match": true
+  },
+  {
+    "t": 5,
+    "n": 8,
+    "parameter": "(5,8)",
+    "tolerable_lost_or_tampered_shares": 3,
+    "share_generation_time_sec": 0.030859999999847787,
+    "recovery_time_sec": 0.0028658000001087203,
+    "mse": 0.0,
+    "psnr": "Infinity",
+    "exact_match": true
+  }
+]

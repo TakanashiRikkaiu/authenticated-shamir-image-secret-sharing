@@ -1,0 +1,29 @@
+{
+  "case_name": "case_A_recoverable_two_tampered_shares",
+  "tamper_share_ids": [
+    1,
+    2
+  ],
+  "tampered_block_count_per_share": 25,
+  "block_size": 16,
+  "detection": {
+    "tp": 50,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1230,
+    "precision": 1.0,
+    "recall": 1.0,
+    "accuracy": 1.0
+  },
+  "authenticated_recovery": {
+    "mse": 0.0,
+    "psnr": "Infinity",
+    "exact_match": true,
+    "recoverable_pixel_rate": 1.0
+  },
+  "baseline_recovery": {
+    "mse": 648.1110229492188,
+    "psnr": 20.014309529538586,
+    "exact_match": false
+  }
+}

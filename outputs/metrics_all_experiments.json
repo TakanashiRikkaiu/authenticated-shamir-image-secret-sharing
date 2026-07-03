@@ -1,0 +1,1792 @@
+[
+  {
+    "image": "data\\gradient_shapes.png",
+    "basic": {
+      "image": "data\\gradient_shapes.png",
+      "color": false,
+      "size": [
+        256,
+        256
+      ],
+      "t": 3,
+      "n": 5,
+      "p": 257,
+      "share_generation_time_sec": 0.021020299999690906,
+      "recovery_time_sec": 0.001999199999772827,
+      "success_recovery": {
+        "selected_indices": [
+          1,
+          2,
+          3
+        ],
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      "below_threshold_failure": {
+        "selected_indices": [
+          1,
+          2
+        ],
+        "mse": 9526.580490112305,
+        "psnr": 8.341433197020375,
+        "exact_match": false
+      },
+      "combination_test": [
+        {
+          "combo": [
+            1,
+            2,
+            3
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            2,
+            4
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            2,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            3,
+            4
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            3,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            4,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            2,
+            3,
+            4
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            2,
+            3,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            2,
+            4,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            3,
+            4,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        }
+      ]
+    },
+    "case_A": {
+      "case_name": "case_A_recoverable_two_tampered_shares",
+      "tamper_share_ids": [
+        1,
+        2
+      ],
+      "tampered_block_count_per_share": 25,
+      "block_size": 16,
+      "detection": {
+        "tp": 50,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1230,
+        "precision": 1.0,
+        "recall": 1.0,
+        "accuracy": 1.0
+      },
+      "authenticated_recovery": {
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true,
+        "recoverable_pixel_rate": 1.0
+      },
+      "baseline_recovery": {
+        "mse": 730.2552185058594,
+        "psnr": 19.496056916821647,
+        "exact_match": false
+      }
+    },
+    "case_B": {
+      "case_name": "case_B_unrecoverable_three_tampered_shares",
+      "tamper_share_ids": [
+        1,
+        2,
+        3
+      ],
+      "tampered_block_count_per_share": 25,
+      "block_size": 16,
+      "detection": {
+        "tp": 75,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1205,
+        "precision": 1.0,
+        "recall": 1.0,
+        "accuracy": 1.0
+      },
+      "authenticated_recovery": {
+        "mse": 2124.6884002685547,
+        "psnr": 14.857851139953107,
+        "exact_match": false,
+        "recoverable_pixel_rate": 0.90234375
+      },
+      "baseline_recovery": {
+        "mse": 742.3586883544922,
+        "psnr": 19.424665651125004,
+        "exact_match": false
+      }
+    },
+    "ratio_experiment": [
+      {
+        "tamper_ratio": 0.0,
+        "repeat": 5,
+        "avg_mse": 0.0,
+        "avg_psnr_capped_99": 99.0,
+        "avg_recovery_rate": 1.0,
+        "exact_match_rate": 1.0,
+        "avg_runtime_sec": 0.015213159999984783
+      },
+      {
+        "tamper_ratio": 0.05,
+        "repeat": 5,
+        "avg_mse": 1000.8337432861329,
+        "avg_psnr_capped_99": 18.1787763832138,
+        "avg_recovery_rate": 0.94921875,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.014751040000192006
+      },
+      {
+        "tamper_ratio": 0.1,
+        "repeat": 5,
+        "avg_mse": 1963.0083984375,
+        "avg_psnr_capped_99": 15.211683135004625,
+        "avg_recovery_rate": 0.8984375,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.014057839999986754
+      },
+      {
+        "tamper_ratio": 0.2,
+        "repeat": 5,
+        "avg_mse": 3862.8124084472656,
+        "avg_psnr_capped_99": 12.303224497177492,
+        "avg_recovery_rate": 0.80078125,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.013022999999884632
+      },
+      {
+        "tamper_ratio": 0.3,
+        "repeat": 5,
+        "avg_mse": 6207.54651184082,
+        "avg_psnr_capped_99": 10.214495255749181,
+        "avg_recovery_rate": 0.69921875,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.012332840000090073
+      },
+      {
+        "tamper_ratio": 0.4,
+        "repeat": 5,
+        "avg_mse": 7702.144473266601,
+        "avg_psnr_capped_99": 9.271050590578081,
+        "avg_recovery_rate": 0.6015625,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.011210380000193254
+      }
+    ],
+    "parameter_experiment": [
+      {
+        "t": 2,
+        "n": 3,
+        "parameter": "(2,3)",
+        "tolerable_lost_or_tampered_shares": 1,
+        "share_generation_time_sec": 0.004832499999793072,
+        "recovery_time_sec": 0.0016893000001800829,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      {
+        "t": 3,
+        "n": 5,
+        "parameter": "(3,5)",
+        "tolerable_lost_or_tampered_shares": 2,
+        "share_generation_time_sec": 0.011796299999332405,
+        "recovery_time_sec": 0.002013000000260945,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      {
+        "t": 4,
+        "n": 6,
+        "parameter": "(4,6)",
+        "tolerable_lost_or_tampered_shares": 2,
+        "share_generation_time_sec": 0.01906570000028296,
+        "recovery_time_sec": 0.0023479999999835854,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      {
+        "t": 5,
+        "n": 8,
+        "parameter": "(5,8)",
+        "tolerable_lost_or_tampered_shares": 3,
+        "share_generation_time_sec": 0.028462600000239036,
+        "recovery_time_sec": 0.003340799999932642,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      }
+    ]
+  },
+  {
+    "image": "data\\checker_circle.png",
+    "basic": {
+      "image": "data\\checker_circle.png",
+      "color": false,
+      "size": [
+        256,
+        256
+      ],
+      "t": 3,
+      "n": 5,
+      "p": 257,
+      "share_generation_time_sec": 0.008498499999404885,
+      "recovery_time_sec": 0.0022318999999697553,
+      "success_recovery": {
+        "selected_indices": [
+          1,
+          2,
+          3
+        ],
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      "below_threshold_failure": {
+        "selected_indices": [
+          1,
+          2
+        ],
+        "mse": 13177.78678894043,
+        "psnr": 6.93237884301994,
+        "exact_match": false
+      },
+      "combination_test": [
+        {
+          "combo": [
+            1,
+            2,
+            3
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            2,
+            4
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            2,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            3,
+            4
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            3,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            4,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            2,
+            3,
+            4
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            2,
+            3,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            2,
+            4,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            3,
+            4,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        }
+      ]
+    },
+    "case_A": {
+      "case_name": "case_A_recoverable_two_tampered_shares",
+      "tamper_share_ids": [
+        1,
+        2
+      ],
+      "tampered_block_count_per_share": 25,
+      "block_size": 16,
+      "detection": {
+        "tp": 50,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1230,
+        "precision": 1.0,
+        "recall": 1.0,
+        "accuracy": 1.0
+      },
+      "authenticated_recovery": {
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true,
+        "recoverable_pixel_rate": 1.0
+      },
+      "baseline_recovery": {
+        "mse": 731.0039825439453,
+        "psnr": 19.4916061784692,
+        "exact_match": false
+      }
+    },
+    "case_B": {
+      "case_name": "case_B_unrecoverable_three_tampered_shares",
+      "tamper_share_ids": [
+        1,
+        2,
+        3
+      ],
+      "tampered_block_count_per_share": 25,
+      "block_size": 16,
+      "detection": {
+        "tp": 75,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1205,
+        "precision": 1.0,
+        "recall": 1.0,
+        "accuracy": 1.0
+      },
+      "authenticated_recovery": {
+        "mse": 1708.0181121826172,
+        "psnr": 15.805878891406506,
+        "exact_match": false,
+        "recoverable_pixel_rate": 0.90234375
+      },
+      "baseline_recovery": {
+        "mse": 761.4197692871094,
+        "psnr": 19.31456212344325,
+        "exact_match": false
+      }
+    },
+    "ratio_experiment": [
+      {
+        "tamper_ratio": 0.0,
+        "repeat": 5,
+        "avg_mse": 0.0,
+        "avg_psnr_capped_99": 99.0,
+        "avg_recovery_rate": 1.0,
+        "exact_match_rate": 1.0,
+        "avg_runtime_sec": 0.01491593999999168
+      },
+      {
+        "tamper_ratio": 0.05,
+        "repeat": 5,
+        "avg_mse": 1311.0059356689453,
+        "avg_psnr_capped_99": 16.977563812418914,
+        "avg_recovery_rate": 0.94921875,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.014125780000176747
+      },
+      {
+        "tamper_ratio": 0.1,
+        "repeat": 5,
+        "avg_mse": 2559.4569396972656,
+        "avg_psnr_capped_99": 14.053844082819404,
+        "avg_recovery_rate": 0.8984375,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.013767639999605308
+      },
+      {
+        "tamper_ratio": 0.2,
+        "repeat": 5,
+        "avg_mse": 5105.005340576172,
+        "avg_psnr_capped_99": 11.053428001725171,
+        "avg_recovery_rate": 0.80078125,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.013009520000014162
+      },
+      {
+        "tamper_ratio": 0.3,
+        "repeat": 5,
+        "avg_mse": 7702.96257019043,
+        "avg_psnr_capped_99": 9.264496270101183,
+        "avg_recovery_rate": 0.69921875,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.01200274000002537
+      },
+      {
+        "tamper_ratio": 0.4,
+        "repeat": 5,
+        "avg_mse": 10484.38491821289,
+        "avg_psnr_capped_99": 7.926603188354679,
+        "avg_recovery_rate": 0.6015625,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.01100767999978416
+      }
+    ],
+    "parameter_experiment": [
+      {
+        "t": 2,
+        "n": 3,
+        "parameter": "(2,3)",
+        "tolerable_lost_or_tampered_shares": 1,
+        "share_generation_time_sec": 0.006088900000577269,
+        "recovery_time_sec": 0.0014559999999619322,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      {
+        "t": 3,
+        "n": 5,
+        "parameter": "(3,5)",
+        "tolerable_lost_or_tampered_shares": 2,
+        "share_generation_time_sec": 0.01338209999994433,
+        "recovery_time_sec": 0.0018487000006643939,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      {
+        "t": 4,
+        "n": 6,
+        "parameter": "(4,6)",
+        "tolerable_lost_or_tampered_shares": 2,
+        "share_generation_time_sec": 0.018754599999738275,
+        "recovery_time_sec": 0.002252799999951094,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      {
+        "t": 5,
+        "n": 8,
+        "parameter": "(5,8)",
+        "tolerable_lost_or_tampered_shares": 3,
+        "share_generation_time_sec": 0.030859999999847787,
+        "recovery_time_sec": 0.0028658000001087203,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      }
+    ]
+  },
+  {
+    "image": "data\\texture_blocks.png",
+    "basic": {
+      "image": "data\\texture_blocks.png",
+      "color": false,
+      "size": [
+        256,
+        256
+      ],
+      "t": 3,
+      "n": 5,
+      "p": 257,
+      "share_generation_time_sec": 0.011707600000590901,
+      "recovery_time_sec": 0.0018669000000954838,
+      "success_recovery": {
+        "selected_indices": [
+          1,
+          2,
+          3
+        ],
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      "below_threshold_failure": {
+        "selected_indices": [
+          1,
+          2
+        ],
+        "mse": 6636.174423217773,
+        "psnr": 9.911625684996926,
+        "exact_match": false
+      },
+      "combination_test": [
+        {
+          "combo": [
+            1,
+            2,
+            3
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            2,
+            4
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            2,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            3,
+            4
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            3,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            4,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            2,
+            3,
+            4
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            2,
+            3,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            2,
+            4,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            3,
+            4,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        }
+      ]
+    },
+    "case_A": {
+      "case_name": "case_A_recoverable_two_tampered_shares",
+      "tamper_share_ids": [
+        1,
+        2
+      ],
+      "tampered_block_count_per_share": 25,
+      "block_size": 16,
+      "detection": {
+        "tp": 50,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1230,
+        "precision": 1.0,
+        "recall": 1.0,
+        "accuracy": 1.0
+      },
+      "authenticated_recovery": {
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true,
+        "recoverable_pixel_rate": 1.0
+      },
+      "baseline_recovery": {
+        "mse": 652.4154205322266,
+        "psnr": 19.985561433664603,
+        "exact_match": false
+      }
+    },
+    "case_B": {
+      "case_name": "case_B_unrecoverable_three_tampered_shares",
+      "tamper_share_ids": [
+        1,
+        2,
+        3
+      ],
+      "tampered_block_count_per_share": 25,
+      "block_size": 16,
+      "detection": {
+        "tp": 75,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1205,
+        "precision": 1.0,
+        "recall": 1.0,
+        "accuracy": 1.0
+      },
+      "authenticated_recovery": {
+        "mse": 1291.044662475586,
+        "psnr": 17.021390943325617,
+        "exact_match": false,
+        "recoverable_pixel_rate": 0.90234375
+      },
+      "baseline_recovery": {
+        "mse": 635.4850921630859,
+        "psnr": 20.099749939672613,
+        "exact_match": false
+      }
+    },
+    "ratio_experiment": [
+      {
+        "tamper_ratio": 0.0,
+        "repeat": 5,
+        "avg_mse": 0.0,
+        "avg_psnr_capped_99": 99.0,
+        "avg_recovery_rate": 1.0,
+        "exact_match_rate": 1.0,
+        "avg_runtime_sec": 0.05609495999960927
+      },
+      {
+        "tamper_ratio": 0.05,
+        "repeat": 5,
+        "avg_mse": 615.014926147461,
+        "avg_psnr_capped_99": 20.26842266500203,
+        "avg_recovery_rate": 0.94921875,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.04942888000005041
+      },
+      {
+        "tamper_ratio": 0.1,
+        "repeat": 5,
+        "avg_mse": 1268.9045440673829,
+        "avg_psnr_capped_99": 17.103387639050872,
+        "avg_recovery_rate": 0.8984375,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.04754311999968195
+      },
+      {
+        "tamper_ratio": 0.2,
+        "repeat": 5,
+        "avg_mse": 2546.666409301758,
+        "avg_psnr_capped_99": 14.07323690386617,
+        "avg_recovery_rate": 0.80078125,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.046872279999843156
+      },
+      {
+        "tamper_ratio": 0.3,
+        "repeat": 5,
+        "avg_mse": 3936.0005584716796,
+        "avg_psnr_capped_99": 12.183306998403985,
+        "avg_recovery_rate": 0.69921875,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.039724419999765816
+      },
+      {
+        "tamper_ratio": 0.4,
+        "repeat": 5,
+        "avg_mse": 5343.157870483398,
+        "avg_psnr_capped_99": 10.855248341459697,
+        "avg_recovery_rate": 0.6015625,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.03912245999999868
+      }
+    ],
+    "parameter_experiment": [
+      {
+        "t": 2,
+        "n": 3,
+        "parameter": "(2,3)",
+        "tolerable_lost_or_tampered_shares": 1,
+        "share_generation_time_sec": 0.008984199999758857,
+        "recovery_time_sec": 0.0019572999999581953,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      {
+        "t": 3,
+        "n": 5,
+        "parameter": "(3,5)",
+        "tolerable_lost_or_tampered_shares": 2,
+        "share_generation_time_sec": 0.011023899999599962,
+        "recovery_time_sec": 0.0029613999995490303,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      {
+        "t": 4,
+        "n": 6,
+        "parameter": "(4,6)",
+        "tolerable_lost_or_tampered_shares": 2,
+        "share_generation_time_sec": 0.025200999999469786,
+        "recovery_time_sec": 0.0031875000004220055,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      {
+        "t": 5,
+        "n": 8,
+        "parameter": "(5,8)",
+        "tolerable_lost_or_tampered_shares": 3,
+        "share_generation_time_sec": 0.04243219999989378,
+        "recovery_time_sec": 0.0035872999997081934,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      }
+    ]
+  },
+  {
+    "image": "data\\synthetic_photo_like.png",
+    "basic": {
+      "image": "data\\synthetic_photo_like.png",
+      "color": false,
+      "size": [
+        256,
+        256
+      ],
+      "t": 3,
+      "n": 5,
+      "p": 257,
+      "share_generation_time_sec": 0.012311000000408967,
+      "recovery_time_sec": 0.002913799999987532,
+      "success_recovery": {
+        "selected_indices": [
+          1,
+          2,
+          3
+        ],
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      "below_threshold_failure": {
+        "selected_indices": [
+          1,
+          2
+        ],
+        "mse": 6885.009704589844,
+        "psnr": 9.75175804125825,
+        "exact_match": false
+      },
+      "combination_test": [
+        {
+          "combo": [
+            1,
+            2,
+            3
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            2,
+            4
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            2,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            3,
+            4
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            3,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            4,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            2,
+            3,
+            4
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            2,
+            3,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            2,
+            4,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            3,
+            4,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        }
+      ]
+    },
+    "case_A": {
+      "case_name": "case_A_recoverable_two_tampered_shares",
+      "tamper_share_ids": [
+        1,
+        2
+      ],
+      "tampered_block_count_per_share": 25,
+      "block_size": 16,
+      "detection": {
+        "tp": 50,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1230,
+        "precision": 1.0,
+        "recall": 1.0,
+        "accuracy": 1.0
+      },
+      "authenticated_recovery": {
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true,
+        "recoverable_pixel_rate": 1.0
+      },
+      "baseline_recovery": {
+        "mse": 580.5179443359375,
+        "psnr": 20.492647121496802,
+        "exact_match": false
+      }
+    },
+    "case_B": {
+      "case_name": "case_B_unrecoverable_three_tampered_shares",
+      "tamper_share_ids": [
+        1,
+        2,
+        3
+      ],
+      "tampered_block_count_per_share": 25,
+      "block_size": 16,
+      "detection": {
+        "tp": 75,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1205,
+        "precision": 1.0,
+        "recall": 1.0,
+        "accuracy": 1.0
+      },
+      "authenticated_recovery": {
+        "mse": 1945.7503051757812,
+        "psnr": 15.239932536313894,
+        "exact_match": false,
+        "recoverable_pixel_rate": 0.90234375
+      },
+      "baseline_recovery": {
+        "mse": 586.8171539306641,
+        "psnr": 20.445775601470032,
+        "exact_match": false
+      }
+    },
+    "ratio_experiment": [
+      {
+        "tamper_ratio": 0.0,
+        "repeat": 5,
+        "avg_mse": 0.0,
+        "avg_psnr_capped_99": 99.0,
+        "avg_recovery_rate": 1.0,
+        "exact_match_rate": 1.0,
+        "avg_runtime_sec": 0.051276380000126666
+      },
+      {
+        "tamper_ratio": 0.05,
+        "repeat": 5,
+        "avg_mse": 1014.6574676513671,
+        "avg_psnr_capped_99": 18.100317918693438,
+        "avg_recovery_rate": 0.94921875,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.053040999999939234
+      },
+      {
+        "tamper_ratio": 0.1,
+        "repeat": 5,
+        "avg_mse": 1767.7657348632813,
+        "avg_psnr_capped_99": 15.674336613635571,
+        "avg_recovery_rate": 0.8984375,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.05020038000020577
+      },
+      {
+        "tamper_ratio": 0.2,
+        "repeat": 5,
+        "avg_mse": 3555.334976196289,
+        "avg_psnr_capped_99": 12.632435675552207,
+        "avg_recovery_rate": 0.80078125,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.04367622000008851
+      },
+      {
+        "tamper_ratio": 0.3,
+        "repeat": 5,
+        "avg_mse": 5764.636901855469,
+        "avg_psnr_capped_99": 10.52801887952607,
+        "avg_recovery_rate": 0.69921875,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.04748798000018724
+      },
+      {
+        "tamper_ratio": 0.4,
+        "repeat": 5,
+        "avg_mse": 7514.623309326172,
+        "avg_psnr_capped_99": 9.372258048993675,
+        "avg_recovery_rate": 0.6015625,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.04560380000002624
+      }
+    ],
+    "parameter_experiment": [
+      {
+        "t": 2,
+        "n": 3,
+        "parameter": "(2,3)",
+        "tolerable_lost_or_tampered_shares": 1,
+        "share_generation_time_sec": 0.0047451999998884276,
+        "recovery_time_sec": 0.0023330000003625173,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      {
+        "t": 3,
+        "n": 5,
+        "parameter": "(3,5)",
+        "tolerable_lost_or_tampered_shares": 2,
+        "share_generation_time_sec": 0.011119599999801721,
+        "recovery_time_sec": 0.002408399999694666,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      {
+        "t": 4,
+        "n": 6,
+        "parameter": "(4,6)",
+        "tolerable_lost_or_tampered_shares": 2,
+        "share_generation_time_sec": 0.018915300000116986,
+        "recovery_time_sec": 0.003741700000318815,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      {
+        "t": 5,
+        "n": 8,
+        "parameter": "(5,8)",
+        "tolerable_lost_or_tampered_shares": 3,
+        "share_generation_time_sec": 0.04081370000039897,
+        "recovery_time_sec": 0.0034633000004760106,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      }
+    ]
+  },
+  {
+    "image": "data\\color_gradient_shapes.png",
+    "basic": {
+      "image": "data\\color_gradient_shapes.png",
+      "color": true,
+      "size": [
+        256,
+        256,
+        3
+      ],
+      "t": 3,
+      "n": 5,
+      "p": 257,
+      "share_generation_time_sec": 0.05104060000030586,
+      "recovery_time_sec": 0.013033099999120168,
+      "success_recovery": {
+        "selected_indices": [
+          1,
+          2,
+          3
+        ],
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      "below_threshold_failure": {
+        "selected_indices": [
+          1,
+          2
+        ],
+        "mse": 11053.304234822592,
+        "psnr": 7.69588237015062,
+        "exact_match": false
+      },
+      "combination_test": [
+        {
+          "combo": [
+            1,
+            2,
+            3
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            2,
+            4
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            2,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            3,
+            4
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            3,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            4,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            2,
+            3,
+            4
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            2,
+            3,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            2,
+            4,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            3,
+            4,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        }
+      ]
+    },
+    "case_A": {
+      "case_name": "case_A_recoverable_two_tampered_shares",
+      "tamper_share_ids": [
+        1,
+        2
+      ],
+      "tampered_block_count_per_share": 25,
+      "block_size": 16,
+      "detection": {
+        "tp": 50,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1230,
+        "precision": 1.0,
+        "recall": 1.0,
+        "accuracy": 1.0
+      },
+      "authenticated_recovery": {
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true,
+        "recoverable_pixel_rate": 1.0
+      },
+      "baseline_recovery": {
+        "mse": 845.66162109375,
+        "psnr": 18.85883739541655,
+        "exact_match": false
+      }
+    },
+    "case_B": {
+      "case_name": "case_B_unrecoverable_three_tampered_shares",
+      "tamper_share_ids": [
+        1,
+        2,
+        3
+      ],
+      "tampered_block_count_per_share": 25,
+      "block_size": 16,
+      "detection": {
+        "tp": 75,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1205,
+        "precision": 1.0,
+        "recall": 1.0,
+        "accuracy": 1.0
+      },
+      "authenticated_recovery": {
+        "mse": 2355.5433451334634,
+        "psnr": 14.409892606234898,
+        "exact_match": false,
+        "recoverable_pixel_rate": 0.90234375
+      },
+      "baseline_recovery": {
+        "mse": 864.2730102539062,
+        "psnr": 18.764294099189925,
+        "exact_match": false
+      }
+    },
+    "ratio_experiment": [
+      {
+        "tamper_ratio": 0.0,
+        "repeat": 5,
+        "avg_mse": 0.0,
+        "avg_psnr_capped_99": 99.0,
+        "avg_recovery_rate": 1.0,
+        "exact_match_rate": 1.0,
+        "avg_runtime_sec": 0.0348145600000862
+      },
+      {
+        "tamper_ratio": 0.05,
+        "repeat": 5,
+        "avg_mse": 1195.8385111490884,
+        "avg_psnr_capped_99": 17.372883774975453,
+        "avg_recovery_rate": 0.94921875,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.04644263999998657
+      },
+      {
+        "tamper_ratio": 0.1,
+        "repeat": 5,
+        "avg_mse": 2495.8449361165362,
+        "avg_psnr_capped_99": 14.164786208481697,
+        "avg_recovery_rate": 0.8984375,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.05772854000006191
+      },
+      {
+        "tamper_ratio": 0.2,
+        "repeat": 5,
+        "avg_mse": 5042.047250366211,
+        "avg_psnr_capped_99": 11.107123198791106,
+        "avg_recovery_rate": 0.80078125,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.05514222000019799
+      },
+      {
+        "tamper_ratio": 0.3,
+        "repeat": 5,
+        "avg_mse": 7348.642027791342,
+        "avg_psnr_capped_99": 9.474595625883007,
+        "avg_recovery_rate": 0.69921875,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.02722036000013759
+      },
+      {
+        "tamper_ratio": 0.4,
+        "repeat": 5,
+        "avg_mse": 9866.209599812824,
+        "avg_psnr_capped_99": 8.190805997119208,
+        "avg_recovery_rate": 0.6015625,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.015632120000009308
+      }
+    ],
+    "parameter_experiment": [
+      {
+        "t": 2,
+        "n": 3,
+        "parameter": "(2,3)",
+        "tolerable_lost_or_tampered_shares": 1,
+        "share_generation_time_sec": 0.02795940000032715,
+        "recovery_time_sec": 0.010693000000173924,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      {
+        "t": 3,
+        "n": 5,
+        "parameter": "(3,5)",
+        "tolerable_lost_or_tampered_shares": 2,
+        "share_generation_time_sec": 0.06129460000011022,
+        "recovery_time_sec": 0.014574100000572798,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      {
+        "t": 4,
+        "n": 6,
+        "parameter": "(4,6)",
+        "tolerable_lost_or_tampered_shares": 2,
+        "share_generation_time_sec": 0.0966511000005994,
+        "recovery_time_sec": 0.024623799999972107,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      {
+        "t": 5,
+        "n": 8,
+        "parameter": "(5,8)",
+        "tolerable_lost_or_tampered_shares": 3,
+        "share_generation_time_sec": 0.14868329999990237,
+        "recovery_time_sec": 0.02601940000022296,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      }
+    ]
+  },
+  {
+    "image": "data\\color_texture.png",
+    "basic": {
+      "image": "data\\color_texture.png",
+      "color": true,
+      "size": [
+        256,
+        256,
+        3
+      ],
+      "t": 3,
+      "n": 5,
+      "p": 257,
+      "share_generation_time_sec": 0.05888649999997142,
+      "recovery_time_sec": 0.014326500000606757,
+      "success_recovery": {
+        "selected_indices": [
+          1,
+          2,
+          3
+        ],
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      "below_threshold_failure": {
+        "selected_indices": [
+          1,
+          2
+        ],
+        "mse": 7393.726099650065,
+        "psnr": 9.44217002758203,
+        "exact_match": false
+      },
+      "combination_test": [
+        {
+          "combo": [
+            1,
+            2,
+            3
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            2,
+            4
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            2,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            3,
+            4
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            3,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            1,
+            4,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            2,
+            3,
+            4
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            2,
+            3,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            2,
+            4,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        },
+        {
+          "combo": [
+            3,
+            4,
+            5
+          ],
+          "mse": 0.0,
+          "psnr": "Infinity",
+          "exact_match": true
+        }
+      ]
+    },
+    "case_A": {
+      "case_name": "case_A_recoverable_two_tampered_shares",
+      "tamper_share_ids": [
+        1,
+        2
+      ],
+      "tampered_block_count_per_share": 25,
+      "block_size": 16,
+      "detection": {
+        "tp": 50,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1230,
+        "precision": 1.0,
+        "recall": 1.0,
+        "accuracy": 1.0
+      },
+      "authenticated_recovery": {
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true,
+        "recoverable_pixel_rate": 1.0
+      },
+      "baseline_recovery": {
+        "mse": 648.1110229492188,
+        "psnr": 20.014309529538586,
+        "exact_match": false
+      }
+    },
+    "case_B": {
+      "case_name": "case_B_unrecoverable_three_tampered_shares",
+      "tamper_share_ids": [
+        1,
+        2,
+        3
+      ],
+      "tampered_block_count_per_share": 25,
+      "block_size": 16,
+      "detection": {
+        "tp": 75,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1205,
+        "precision": 1.0,
+        "recall": 1.0,
+        "accuracy": 1.0
+      },
+      "authenticated_recovery": {
+        "mse": 1998.5304158528645,
+        "psnr": 15.123695986462959,
+        "exact_match": false,
+        "recoverable_pixel_rate": 0.90234375
+      },
+      "baseline_recovery": {
+        "mse": 645.1313171386719,
+        "psnr": 20.034322361488876,
+        "exact_match": false
+      }
+    },
+    "ratio_experiment": [
+      {
+        "tamper_ratio": 0.0,
+        "repeat": 5,
+        "avg_mse": 0.0,
+        "avg_psnr_capped_99": 99.0,
+        "avg_recovery_rate": 1.0,
+        "exact_match_rate": 1.0,
+        "avg_runtime_sec": 0.01989352000018698
+      },
+      {
+        "tamper_ratio": 0.05,
+        "repeat": 5,
+        "avg_mse": 933.7247650146485,
+        "avg_psnr_capped_99": 18.43164381702448,
+        "avg_recovery_rate": 0.94921875,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.01913006000013411
+      },
+      {
+        "tamper_ratio": 0.1,
+        "repeat": 5,
+        "avg_mse": 2126.1467224121093,
+        "avg_psnr_capped_99": 14.860259407134379,
+        "avg_recovery_rate": 0.8984375,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.018335899999874526
+      },
+      {
+        "tamper_ratio": 0.2,
+        "repeat": 5,
+        "avg_mse": 3977.989460245768,
+        "avg_psnr_capped_99": 12.145441613494864,
+        "avg_recovery_rate": 0.80078125,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.017972200000076554
+      },
+      {
+        "tamper_ratio": 0.3,
+        "repeat": 5,
+        "avg_mse": 6078.049381510416,
+        "avg_psnr_capped_99": 10.294479052196714,
+        "avg_recovery_rate": 0.69921875,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.01619914000002609
+      },
+      {
+        "tamper_ratio": 0.4,
+        "repeat": 5,
+        "avg_mse": 8036.087994384766,
+        "avg_psnr_capped_99": 9.080810986207604,
+        "avg_recovery_rate": 0.6015625,
+        "exact_match_rate": 0.0,
+        "avg_runtime_sec": 0.014932780000162894
+      }
+    ],
+    "parameter_experiment": [
+      {
+        "t": 2,
+        "n": 3,
+        "parameter": "(2,3)",
+        "tolerable_lost_or_tampered_shares": 1,
+        "share_generation_time_sec": 0.018988400000125694,
+        "recovery_time_sec": 0.0073013999999602675,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      {
+        "t": 3,
+        "n": 5,
+        "parameter": "(3,5)",
+        "tolerable_lost_or_tampered_shares": 2,
+        "share_generation_time_sec": 0.040952199999992445,
+        "recovery_time_sec": 0.010637299999871175,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      {
+        "t": 4,
+        "n": 6,
+        "parameter": "(4,6)",
+        "tolerable_lost_or_tampered_shares": 2,
+        "share_generation_time_sec": 0.06339549999938754,
+        "recovery_time_sec": 0.013457000000016706,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      },
+      {
+        "t": 5,
+        "n": 8,
+        "parameter": "(5,8)",
+        "tolerable_lost_or_tampered_shares": 3,
+        "share_generation_time_sec": 0.10169529999984661,
+        "recovery_time_sec": 0.01532489999954123,
+        "mse": 0.0,
+        "psnr": "Infinity",
+        "exact_match": true
+      }
+    ]
+  }
+]

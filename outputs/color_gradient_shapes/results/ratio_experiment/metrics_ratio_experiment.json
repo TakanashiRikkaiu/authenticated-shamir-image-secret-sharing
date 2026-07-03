@@ -1,0 +1,56 @@
+[
+  {
+    "tamper_ratio": 0.0,
+    "repeat": 5,
+    "avg_mse": 0.0,
+    "avg_psnr_capped_99": 99.0,
+    "avg_recovery_rate": 1.0,
+    "exact_match_rate": 1.0,
+    "avg_runtime_sec": 0.0348145600000862
+  },
+  {
+    "tamper_ratio": 0.05,
+    "repeat": 5,
+    "avg_mse": 1195.8385111490884,
+    "avg_psnr_capped_99": 17.372883774975453,
+    "avg_recovery_rate": 0.94921875,
+    "exact_match_rate": 0.0,
+    "avg_runtime_sec": 0.04644263999998657
+  },
+  {
+    "tamper_ratio": 0.1,
+    "repeat": 5,
+    "avg_mse": 2495.8449361165362,
+    "avg_psnr_capped_99": 14.164786208481697,
+    "avg_recovery_rate": 0.8984375,
+    "exact_match_rate": 0.0,
+    "avg_runtime_sec": 0.05772854000006191
+  },
+  {
+    "tamper_ratio": 0.2,
+    "repeat": 5,
+    "avg_mse": 5042.047250366211,
+    "avg_psnr_capped_99": 11.107123198791106,
+    "avg_recovery_rate": 0.80078125,
+    "exact_match_rate": 0.0,
+    "avg_runtime_sec": 0.05514222000019799
+  },
+  {
+    "tamper_ratio": 0.3,
+    "repeat": 5,
+    "avg_mse": 7348.642027791342,
+    "avg_psnr_capped_99": 9.474595625883007,
+    "avg_recovery_rate": 0.69921875,
+    "exact_match_rate": 0.0,
+    "avg_runtime_sec": 0.02722036000013759
+  },
+  {
+    "tamper_ratio": 0.4,
+    "repeat": 5,
+    "avg_mse": 9866.209599812824,
+    "avg_psnr_capped_99": 8.190805997119208,
+    "avg_recovery_rate": 0.6015625,
+    "exact_match_rate": 0.0,
+    "avg_runtime_sec": 0.015632120000009308
+  }
+]
